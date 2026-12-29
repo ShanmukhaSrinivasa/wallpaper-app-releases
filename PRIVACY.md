@@ -1,6 +1,6 @@
 # WallStash privacy policy
 
-Last updated: 25 December 2026
+Last updated: 29 December 2026
 
 WallStash is an animated wallpaper app for Windows, made by SixFace Labs. **It does not collect, sell or share your personal information.**
 There are no accounts, no ads and no usage tracking.
@@ -19,6 +19,9 @@ There are no accounts, no ads and no usage tracking.
   scenes. This is not sent anywhere.
 - **Export.** A `.wallstash` file is made only when you ask for it, and is saved where you choose. It contains the
   wallpapers, scenes and widget texts you export, so share it only with people you trust.
+- **Sharing a scene.** A `.wallscene` file is also made only when you ask for it. It contains the scene's wallpaper file and
+  its look, but not what you wrote in your note, countdown and world clock. The wallpaper goes in unchanged, so a photo
+  can still hold details such as where it was taken, and a web page takes its whole folder along.
 
 ## What uses the internet
 
